@@ -1,0 +1,249 @@
+body {
+    background-color: #eee
+}
+
+.header {
+    margin: auto;
+    background-color: #18477B;
+    width: 70%;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.header h1 {
+    color: white;
+    font-size: 35px;
+}
+
+.header p {
+    color: #bac2d2;
+    font-size: 20px;
+}
+
+.header table {
+    margin: auto;
+}
+
+.header td {
+    padding: 10px;
+    font-size: 17px;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+}
+
+.about {
+    width: 70%;
+    padding: 20px;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.about h1 {
+    border-bottom: 2px solid #eee;
+    margin: 0;
+    padding: 10PX;
+    color: #0C65AB;
+}
+
+.about img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.about div {
+    padding-left: 50px;
+}
+
+.about span {
+
+    color: #0C65AB;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.about .first,
+.second {
+    color: #4d5567;
+    font-weight: bold;
+}
+
+.about .first {
+    font-size: 19px;
+}
+
+.second {
+    font-size: 16px;
+}
+
+.about button {
+    color: white;
+    background-color: #0C65AB;
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.skills {
+    width: 70%;
+    padding: 20px;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.skills h1 {
+    border-bottom: 2px solid #eee;
+    margin: 0;
+    padding: 10PX;
+    color: #0C65AB;
+}
+
+.skills .fp {
+    color: #4d5567;
+}
+
+.skills table {
+    margin: auto;
+}
+
+.skills div {
+    background-color: #F7FBFC;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.skills div h2 {
+    color: #0C65AB;
+    margin: 0;
+}
+
+.skills div p {
+    color: #4d5567;
+}
+
+.experience {
+    width: 70%;
+    padding: 20px;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.experience h1 {
+    border-bottom: 2px solid #eee;
+    margin: 0;
+    padding: 10PX;
+    color: #0C65AB;
+}
+
+.experience .card1 {
+    background-color: #F7FBFC;
+    padding: 10px;
+    margin-top: 20px;
+    border-left: 5px solid #18477B;
+    border-radius: 10px;
+}
+
+.experience .card1 table img {
+    width: 50px;
+    height: 50px;
+    border-radius: 25%;
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #eee;
+}
+
+.experience .card1 table div {
+    margin-left: 30px;
+}
+
+.experience .card1 table div .out {
+    color: #0C65AB;
+    font-size: 20px;
+}
+
+.card1 p {
+    color: #4d5567;
+}
+
+.experience .card2 {
+    background-color: #F7FBFC;
+    padding: 10px;
+    margin-top: 20px;
+    border-left: 5px solid #18477B;
+    border-radius: 10px;
+}
+
+.experience .card2 table img {
+    width: 50px;
+    height: 50px;
+    border-radius: 25%;
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #eee;
+}
+
+.experience .card2 table div {
+    margin-left: 30px;
+}
+
+.experience .card2 table div .out {
+    color: #0C65AB;
+    font-size: 20px;
+}
+
+.card2 p {
+    color: #4d5567;
+}
+
+.contact {
+    width: 70%;
+    padding: 20px;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: #18477B;
+}
+
+.contact h1 {
+    border-bottom: 1px solid #848484;
+    margin: 0;
+    padding: 10PX;
+    color: white;
+}
+
+.contact p {
+    color: white;
+}
+
+.contact td {
+    padding: 10px;
+    font-size: 17px;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+}
+
+footer {
+    background-color: #061A35;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    width: 70%;
+    margin: 15px auto;
+    border-radius: 12px;
+    font-size: 10px;
+}
+
+footer span {
+    color: #8DBCE5;
+    font-weight: bold;
+}
